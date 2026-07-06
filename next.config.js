@@ -9,6 +9,7 @@ const nextConfig = {
         { source: '/mcadams', destination: '/mcadams.html' },
         { source: '/mcadams-plumbing', destination: '/mcadams.html' },
         { source: '/locations', destination: '/locations.html' },
+        { source: '/mesa-branded-location-lp', destination: '/Mesa Branded Location LP.html' },
         { source: '/privacy-policy', destination: '/privacy-policy.html' },
         { source: '/terms-of-service', destination: '/terms-of-service.html' },
         { source: '/boulder', destination: '/boulder.html' },
